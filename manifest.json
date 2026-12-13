@@ -1,0 +1,27 @@
+{
+  "name": "ミトオシボード｜絵カードのスケジュール",
+  "short_name": "ミトオシボード",
+  "description": "一日の予定を絵カードで並べ、いま・つぎ・おわりがひと目で分かるボード。のこり時間が見えるタイマー、〜したら〜カード、予定変更のお知らせ、写真カード、印刷にも対応。",
+  "id": "/mitooshi-board/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
